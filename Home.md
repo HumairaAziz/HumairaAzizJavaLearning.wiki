@@ -1,4 +1,4 @@
-Class :
+### ****Class :
            A Class is a Keyword. A class can be  define as a template that describe the behaviours and attributes.
            You need to have a class before you can create an object.
   
@@ -61,7 +61,7 @@ Non Access Modifiers:
  to achieve many other functionality.
 The static modifier for creating class methods and variables
 The final modifier for finalizing the implementations of classes, methods, and variables.
-The abstract modifier for creating abstract classes and methods.
+****The abstract modifier for creating abstract classes and methods.
 The synchronized and volatile modifiers, which are used for threads.
 
 Private Access Modifier:
